@@ -1,0 +1,4 @@
+binds {
+    Mod+A hotkey-overlay-title="App Launcher: Toggle" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Super+A hotkey-overlay-title="App Launcher: Open" { spawn "dms" "ipc" "call" "spotlight" "open"; }
+}

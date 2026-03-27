@@ -1,0 +1,17 @@
+output "eDP-1" {
+    mode "1920x1080@120.002" 
+    scale 1.25
+    hot-corners {
+        off
+    }
+}
+
+output "HDMI-A-1" {
+    mode "1920x1080@100.000"
+    scale 1
+    focus-at-startup
+
+    hot-corners {
+        off
+    }
+}

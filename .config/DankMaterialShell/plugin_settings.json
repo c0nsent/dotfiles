@@ -1,0 +1,11 @@
+{
+  "dankPomodoroTimer": {
+    "enabled": true
+  },
+  "dankBatteryAlerts": {
+    "enabled": true
+  },
+  "wallpaperBing": {
+    "enabled": true
+  }
+}
