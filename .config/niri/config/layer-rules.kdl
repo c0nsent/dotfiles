@@ -6,5 +6,14 @@ layer-rule {
 layer-rule {
     match namespace="^notifications$"
     match namespace="^dms:notification-popup$"
+
     block-out-from "screencast"
+}
+
+/-layer-rule {
+    match namespace="dms:bar"
+    background-effect { 
+        blur true
+        xray false
+    }
 }
