@@ -1,16 +1,30 @@
 window-rule {
     geometry-corner-radius 12 
     clip-to-geometry true
+   
 }
 
 window-rule {
-    match app-id=r#"zen$"# title="^Picture-in-Picture$"
+    match app-id="zen" title="Picture-in-Picture"
+    match app-id="org.quickshell"
+    match app-id="com.github.tchx84.Flatseal" 
+    match app-id="steam"  
+    match app-id="timeshift-gtk" 
+    exclude title="Steam"
     open-floating true
 }
 
 window-rule {
-    match app-id=r#"^steam$"# title=r#"^notificationtoasts_\d+_desktop$"#
+    match app-id="Happ"
+    max-width 1007
+    max-height 640
+    open-floating true
+}
+
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
     default-floating-position x=10 y=10 relative-to="bottom-right"
+    block-out-from "screencast"
     open-focused false
 }
 
@@ -18,4 +32,12 @@ window-rule {
     match app-id="discord" title="Discord Updater"
     open-focused false
 }
+
+window-rule {
+    match app-id="jetbrains-clion"
+    match app-id="obsidian"
+    match app-id="steam" title="Steam"
+    open-maximized true
+}
+
 
