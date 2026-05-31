@@ -1,0 +1,32 @@
+blur {
+    passes 2
+    offset 5 
+    noise 0.02
+    saturation 3
+}
+
+window-rule {
+    match is-floating=true
+
+    background-effect {
+        xray false
+    }
+}
+
+layer-rule {
+    match layer="top"
+    match layer="overlay"
+
+    background-effect {
+        xray false
+    }
+}
+
+window-rule {
+    match app-id="zen"
+
+    draw-border-with-background false
+    background-effect {
+        blur true
+    }
+}
